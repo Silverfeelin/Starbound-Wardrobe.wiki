@@ -38,12 +38,13 @@ An example can be found in [`/wardrobe/custom_sample.json`](https://github.com/S
 
 # Item providers
 
-A newer method of providing items to the Wardrobe is by supplying the Wardrobe with an item provider. This is a script that can run some code to determine what items should be made available to the Wardrobe. This is especially useful for species mods that have irregular body types.
-
 > Most clothing mods will not need an item provider because their clothing fits all species with normal body types. That said, these items will show up even on species that can't use such clothing.
 
-The three options are the same as with normal item files, but the path to patch changes.
-`vanilla` => `scripts/vanilla`, `mod` => `scripts/mod`, `custom` => `scripts/custom`
+A newer method of providing items to the Wardrobe is by supplying the Wardrobe with an item provider. This is a script that can run some code to determine what items should be made available to the Wardrobe. This is especially useful for species mods that have irregular body types.
+
+The script runs from the context of a scripted interface, meaning you can access tables such as `player` and `world`.  
+Items should be imported under the global variable `import`. The format is identical to that of an [item file](#item-files).
+
 Just like item files, you should use a unique name for the item provider script, and it is highly recommended to put the script in the `wardrobe` folder.
 
 **`/wardrobe/wardrobe.config.patch`**
@@ -52,10 +53,18 @@ Just like item files, you should use a unique name for the item provider script,
 [
   {
     "op": "add",
-    "path": "/scripts/mod/-",
+    "path": "/scripts/mod/-", // can also be 'vanilla' or 'custom'
     "value": "/wardrobe/itemProvider.lua"
   }
 ]
 ```
 
 **`itemProvider.lua`**
+
+This provider simply makes the item file available to one species, and not to any other species. Other options include limiting items to gender or even known blueprints or techs.
+
+```lua
+if player.species() == "myspecies" then
+  import = root.assetJson("/wardrobe/itemFile.json")
+end
+```
