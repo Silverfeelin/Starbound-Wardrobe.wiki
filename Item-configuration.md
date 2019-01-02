@@ -18,7 +18,7 @@ The main method of supplying the Wardrobe with items is by patching in an item f
 ]
 ```
 
-**`itemFile.json`**
+**`/wardrobe/itemFile.json`**
 
 The format of this file is described in [[Item file format]].  
 You should also check out [Silverfeelin/Starbound-WardrobeItemFetcher](https://github.com/Silverfeelin/Starbound-WardrobeItemFetcher). This tool can be used to create the item file from an assets folder, `pak` or `zip`.
@@ -60,7 +60,7 @@ Just like item files, you should use a unique name for the item provider script,
 ]
 ```
 
-**`itemProvider.lua`**
+**`/wardrobe/itemProvider.lua`**
 
 This provider simply makes the item file available to one species, and not to any other species. Other options include limiting items to gender or even known blueprints or techs. You could also loop over all items from the `root.assetJson` call and filter them.
 
