@@ -22,15 +22,15 @@ The main method of supplying the Wardrobe with items is by patching in an item f
 
 See [Silverfeelin/Starbound-WardrobeItemFetcher](https://github.com/Silverfeelin/Starbound-WardrobeItemFetcher). This tool can be used to create the item file from an assets folder, `pak` or `zip`.
 
-## Vanilla
+## `vanilla`
 
 The Wardrobe defines vanilla items present in the base game. You won't need to patch this.
 
-## Mod
+## `mod`
 
 Mods usually add their own clothing to this section to show up in the 'Mod' tab. This separates the clothing from the vanilla items, making it easier for users to find the right items.
 
-## Custom
+## `custom`
 
 The custom item section should define items that work without any mods. Generally these list custom items created through directives-based drawables, such as those created by the [Hatter](https://github.com/Silverfeelin/Starbound-Hatter) tool.
 
