@@ -1,4 +1,4 @@
-The Wardrobe item configuration defines what items should be visible in the Wardrobe interface. Starbound lacks the API needed to dynamically load items from the item database, so this solution allows us to patch in any items that exist in the game.
+The Wardrobe item configuration defines what items should be visible in the Wardrobe interface. Starbound lacks the API needed to dynamically load items from the item database, so this solution allows us to patch in any clothing that can be spawned.
 
 * [`/wardrobe/wardrobe.config`](https://github.com/Silverfeelin/Starbound-Wardrobe/blob/master/wardrobe/wardrobe.config)
 
