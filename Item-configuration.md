@@ -62,7 +62,7 @@ Just like item files, you should use a unique name for the item provider script,
 
 **`itemProvider.lua`**
 
-This provider simply makes the item file available to one species, and not to any other species. Other options include limiting items to gender or even known blueprints or techs.
+This provider simply makes the item file available to one species, and not to any other species. Other options include limiting items to gender or even known blueprints or techs. You could also loop over all items from the `root.assetJson` call and filter them.
 
 ```lua
 if player.species() == "myspecies" then
