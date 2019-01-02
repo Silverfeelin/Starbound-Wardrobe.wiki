@@ -20,7 +20,8 @@ The main method of supplying the Wardrobe with items is by patching in an item f
 
 **`itemFile.json`**
 
-See [Silverfeelin/Starbound-WardrobeItemFetcher](https://github.com/Silverfeelin/Starbound-WardrobeItemFetcher). This tool can be used to create the item file from an assets folder, `pak` or `zip`.
+The format of this file is described in [[Item file format]].  
+You should also check out [Silverfeelin/Starbound-WardrobeItemFetcher](https://github.com/Silverfeelin/Starbound-WardrobeItemFetcher). This tool can be used to create the item file from an assets folder, `pak` or `zip`.
 
 ## `vanilla`
 
