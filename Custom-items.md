@@ -1,4 +1,4 @@
-Custom items, such as the ones created by the [Hatter](https://silverfeelin.github.io/Starbound-Hatter/), can be added to the Wardrobe by putting the item descriptors into a Wardrobe item file. You can do this by creating a new mod
+Custom items, such as the ones created by the [Hatter](https://silverfeelin.github.io/Starbound-Hatter/), can be added to the Wardrobe by putting the item descriptors into a Wardrobe item file. You can do this by creating a new mod.
 
 ## Metadata
 
