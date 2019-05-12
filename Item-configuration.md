@@ -37,6 +37,8 @@ The custom item section should define items that work without any mods. Generall
 
 An example can be found in [`/wardrobe/custom_sample.json`](https://github.com/Silverfeelin/Starbound-Wardrobe/blob/master/wardrobe/custom_sample.json). Please note that this file is not loaded by the Wardrobe so the item will not show up in-game.
 
+For more information, please see [[Custom items]].
+
 # Item providers
 
 > Most clothing mods will not need an item provider because their clothing fits all species with normal body types. That said, these items will show up even on species that can't use such clothing.
