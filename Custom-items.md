@@ -18,6 +18,8 @@ Custom items, such as the ones created by the [Hatter](https://silverfeelin.gith
 
 ## Patch
 
+Add your custom item file to the Wardrobe.
+
 `/wardrobe/wardrobe.config.patch`
 ```json5
 [
@@ -30,6 +32,8 @@ Custom items, such as the ones created by the [Hatter](https://silverfeelin.gith
 ```
 
 ## Item file
+
+* Define your custom items.
 
 `/wardrobe/yourUniqueFile.json`
 ```json5
