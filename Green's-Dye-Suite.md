@@ -6,6 +6,6 @@ To get started, all you need is [Green's Dye Suite](https://steamcommunity.com/s
 
 With the Dye Suite installed, you will find a new color option available for every item, including those that can't be dyed normally. When you select this dye, changes in Green's Dye Suite are automatically applied in the Wardrobe.
 
-> The dye remains selected when you change items. This allows you to easily try out your current palette on various items.
+> The dye remains selected when you change items. This allows you to easily try out the dye on various items.
 
 ![](https://i.imgur.com/6hgKSeM.png "Recolored clothing from KawaiStuff+")
